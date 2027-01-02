@@ -5,7 +5,7 @@
     "url": "https://ethberry.io/"
   },
   "dependencies": {
-    "@apollo/server": "5.5.2",
+    "@apollo/server": "5.5.5",
     "@as-integrations/express5": "1.1.2",
     "@nestjs/apollo": "13.4.5",
     "@nestjs/common": "11.2.16",
@@ -21,7 +21,7 @@
     "class-validator": "0.15.1",
     "dotenv": "17.4.2",
     "express": "5.3.0",
-    "graphql": "16.15.0",
+    "graphql": "16.16.0",
     "reflect-metadata": "0.2.2",
     "rxjs": "7.8.2",
     "socket.io": "4.8.4"
@@ -35,10 +35,10 @@
     "husky": "9.1.7",
     "jest": "30.5.2",
     "lint-staged": "16.4.0",
-    "prettier": "3.10.1",
-    "ts-jest": "29.4.15",
+    "prettier": "3.10.3",
+    "ts-jest": "29.4.16",
     "ts-node": "10.9.2",
-    "tsc-watch": "7.2.1",
+    "tsc-watch": "7.2.2",
     "typescript": "5.9.3"
   },
   "engines": {
