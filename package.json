@@ -27,7 +27,7 @@
     "socket.io": "4.8.4"
   },
   "devDependencies": {
-    "@ethberry/eslint-config": "5.0.13",
+    "@ethberry/eslint-config": "5.4.1",
     "@nestjs/testing": "11.2.16",
     "@types/express": "5.0.6",
     "@types/jest": "30.0.0",
